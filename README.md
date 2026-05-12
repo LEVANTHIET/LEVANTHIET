@@ -23,7 +23,7 @@ Whether it's a collaborative university project or a small personal endeavor, I 
 ### 🚀 Projects
 * **[Neon Tetris]** - *JavaScript & HTML*
   * My first personal project I made.
-  * **Highlight:**Followed strict linting conventions, and focused on practical usability.
+  * **Highlight:** Followed strict linting conventions, and focused on practical usability.
 * **[ToDo & Chat]** - *TypeScript, JS & CSS*
   * A project focusing on system structure, good experience for user and nice UI. 
 
